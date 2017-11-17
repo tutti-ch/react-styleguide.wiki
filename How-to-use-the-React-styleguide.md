@@ -13,6 +13,7 @@ Steps:
 5- Commit and push
  
 To add new icons and recompile, stop server and run commandnpm. Then run styleguide-server again.
+
 To find location of files; check out the readme file part at the top of the component in the style guide.
 The wrappers for the styleguide are in styleguide/components.
 Things to improve in the future:
