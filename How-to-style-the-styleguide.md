@@ -1,7 +1,7 @@
 In React Devtools for Chrome, inspect the element to style
 Look for the component in the components folder (https://github.com/styleguidist/react-styleguidist/tree/master/src/rsg-components)
-Look for the file > component_nameRenderer and look for the object that has to be styled
-In the styleguide.config.js add a new object named component_name (WITHOUT RENDERER), with a child object named like the one that has to be styled. Add the styles there
+Look for the file _component_nameRenderer_ and look for the object that has to be styled
+In the styleguide.config.js add a new object named _component_name_ (WITHOUT RENDERER), with a child object named like the one that has to be styled. Add the styles there
 Example:
  
 For the element preview-0-61, inspecting with React Devtools we see its under PlaygroundRenderer component, so in styleguide.config.js we add:
