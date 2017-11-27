@@ -1,6 +1,6 @@
 In React Devtools for Chrome, inspect the element to style
 Look for the component in the components folder (https://github.com/styleguidist/react-styleguidist/tree/master/src/rsg-components)
-Look for the file component_nameRenderer and look for the object that has to be styled
+Look for the file > component_nameRenderer and look for the object that has to be styled
 In the styleguide.config.js add a new object named component_name (WITHOUT RENDERER), with a child object named like the one that has to be styled. Add the styles there
 Example:
  
