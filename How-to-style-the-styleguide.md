@@ -10,7 +10,7 @@ Example:
  
 For the element preview-0-61, inspecting with React Devtools we see its under PlaygroundRenderer component, so in styleguide.config.js we add:
 Playground: {
-  preview: {
+preview: {
   position: 'relative !important',
   padding: '50px',
   background: '#f2f2f2'
