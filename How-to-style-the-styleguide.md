@@ -2,7 +2,7 @@
 
 2 - Look for the component in the components folder (https://github.com/styleguidist/react-styleguidist/tree/master/src/rsg-components)
 
-3 - Look for the file _component_nameRenderer_ and find for the object that has to be styled.
+3 - Look for the file _component_nameRenderer_ and find the object that has to be styled.
 
 4 -In the styleguide.config.js add a new object named _component_name_ (WITHOUT RENDERER), with a child object named like the one that has to be styled. Add the styles there.
 
