@@ -16,3 +16,5 @@ preview: {
   background: '#f2f2f2'
  }
 }
+
+https://react-styleguidist.js.org/docs/cookbook.html#how-to-change-styles-of-a-style-guide
