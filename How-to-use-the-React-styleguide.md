@@ -2,15 +2,16 @@ Steps:
 1- Checkout styleguide from GitHub (https://github.com/tutti-ch/react-styleguide)
 
 2- Install it using command
-  npm install
+   `npm install`
 
 3- Run it using command
-    npm run styleguide-server
+   `npm run dev`
 
-4- Before publishing to Github pages
-  npm run styleguide-build
+4- Commit and push
 
-5- Commit and push
+5- Publish it running 
+
+   `Npm run dist:publish`
  
 To add new icons and recompile, stop server and run npm install. Then run styleguide-server again.
 
