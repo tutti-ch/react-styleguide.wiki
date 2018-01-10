@@ -12,9 +12,10 @@
 
 5- Publish it running `npm run dist:publish`
 
-6- Go to the react branch and update the version using `npm update tutti-ch-styleguide`. Commit and push.
-   Note: this updates one version at a time. If needs to be updated more than one needs to be done manually (ask Javas / Marcello)
- 
+6- Go to the react branch and update the version using `npm update tutti-ch-styleguide`. Note: this updates one version at a time. If needs to be updated more than one needs to be done manually (ask Javas / Marcello)
+
+7- Commit and push in the react branch.
+   
 To add new icons and recompile, stop server and `npm run dev`. `npm run dist:publish`.
 
 To find location of files; check out the readme file part at the top of the component in the style guide.
