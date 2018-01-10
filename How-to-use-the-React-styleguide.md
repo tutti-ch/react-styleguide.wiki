@@ -21,6 +21,6 @@ To add new icons and recompile, stop server and `npm run dev`. `npm run dist:pub
 To find location of files; check out the readme file part at the top of the component in the style guide.
 The wrappers for the styleguide are in styleguide/components.
 
-### Tip: How to edit styleguide locally without having to push-publish-update all the time
+### How to edit styleguide locally without having to push-publish-update all the time
 
 Edit the files in tutti-web/node_modules to get a fast preview. Once finished, copy paste the changes into the styleguide and follow the process explained previously
