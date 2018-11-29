@@ -17,4 +17,7 @@ preview: {
  }
 }
 
+For the elements that are not inside a 'Renderer' element (ie: 'content') we place the styles inside the 'styles' object in the styleguide.config.js file.
+
 https://react-styleguidist.js.org/docs/cookbook.html#how-to-change-styles-of-a-style-guide
+
