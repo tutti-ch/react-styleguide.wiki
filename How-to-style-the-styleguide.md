@@ -21,3 +21,13 @@ For the elements that are not inside a 'Renderer' element (ie: 'content') we pla
 
 https://react-styleguidist.js.org/docs/cookbook.html#how-to-change-styles-of-a-style-guide
 
+
+### How to use a different component name to be displayed in the sidebar
+
+At the beginning of the component add:
+
+/**
+
+The only true button.
+@visibleName This is your new name 🐙 */
+
